@@ -106,10 +106,4 @@ g++ -std=c++17 generate_PIM_isa.cpp -o lutonic
 | 4-bit MAC   | 2,880 GOPS | 2.16 pJ/OP        |
 *(Matches paper's Section V-B results)*
 
-## Acknowledgments
-- Dr. Ganguly et al. for the **pPIM architecture paper**.
-- LLVM community for compiler infrastructure.
 
-## Team
-- **[Kamalesh (Myself)](https://github.com/kamalesh-og)** - Responsible for LLVM IR analysis & ISA codegen, C++ optimization for production, Python prototype development, Memory mapping logic, Verification against pPIM specs, Performance benchmarking
-- **[Mythri Vellanki](https://github.com/mythri1010)** - Worked on the Website and Code Management
